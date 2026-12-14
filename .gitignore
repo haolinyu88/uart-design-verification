@@ -1,0 +1,42 @@
+# simulation output
+work/
+csrc/
+*.simv
+*.simv.daidir/
+*.log
+*.vcd
+*.vpd
+*.wlf
+transcript
+modelsim.ini
+ucli.key
+AN.DB/
+DVEfiles/
+vlogan.log
+novas.*
+verdi*/
+
+# coverage
+*.vdb/
+coverage/*.ucdb
+coverage/html/
+
+# Vivado
+*.jou
+*.str
+.Xil/
+vivado*/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# temp
+__pycache__/
+*.pyc
+
+# submission package and the unfilled report draft
+submission/
+*.zip
+docs/UART_Final_Report.docx
