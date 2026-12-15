@@ -40,3 +40,6 @@ __pycache__/
 submission/
 *.zip
 docs/UART_Final_Report.docx
+
+# portable copies
+export/
